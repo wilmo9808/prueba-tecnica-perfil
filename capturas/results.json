@@ -1,0 +1,228 @@
+[
+  {
+    "prueba": "1. Carga sin errores ni warnings en consola",
+    "ok": true,
+    "detalle": "0 mensajes"
+  },
+  {
+    "prueba": "1b. Cero peticiones externas",
+    "ok": true,
+    "detalle": "1 petición(es), todas locales"
+  },
+  {
+    "prueba": "1c. Peso del archivo",
+    "ok": true,
+    "detalle": "49.2 KB"
+  },
+  {
+    "prueba": "2a. Tema inicial = dark (sistema dark, sin preferencia guardada)",
+    "ok": true,
+    "detalle": "dark"
+  },
+  {
+    "prueba": "2b. role=switch y aria-checked=true",
+    "ok": true,
+    "detalle": ""
+  },
+  {
+    "prueba": "2c. Clic cambia a light y cambia el fondo",
+    "ok": true,
+    "detalle": "rgb(10, 12, 15) -> rgb(248, 250, 252)"
+  },
+  {
+    "prueba": "2d. aria-checked se actualiza a false",
+    "ok": true,
+    "detalle": ""
+  },
+  {
+    "prueba": "2e. Guardado en localStorage",
+    "ok": true,
+    "detalle": ""
+  },
+  {
+    "prueba": "2f. Persiste al recargar",
+    "ok": true,
+    "detalle": ""
+  },
+  {
+    "prueba": "2g. Operable con Espacio y Enter",
+    "ok": true,
+    "detalle": "Espacio->dark, Enter->light"
+  },
+  {
+    "prueba": "5c. Contraste AA (>=4.5:1) en los 8 combos tema x acento",
+    "ok": true,
+    "detalle": {
+      "texto/fondo": [
+        15.96,
+        "dark/naranja"
+      ],
+      "muted/surface": [
+        7.58,
+        "light/naranja"
+      ],
+      "muted/fondo": [
+        7.24,
+        "light/azul"
+      ],
+      "acento/fondo": [
+        4.95,
+        "light/naranja"
+      ],
+      "acento/surface": [
+        5.18,
+        "light/naranja"
+      ],
+      "acento/chip": [
+        4.73,
+        "light/naranja"
+      ],
+      "boton(texto/acento)": [
+        5.18,
+        "light/naranja"
+      ],
+      "borde-control/surface": [
+        3.93,
+        "dark/naranja"
+      ]
+    }
+  },
+  {
+    "prueba": "5d. Bordes de controles >=3:1 (WCAG 1.4.11)",
+    "ok": true,
+    "detalle": [
+      3.93,
+      "dark/naranja"
+    ]
+  },
+  {
+    "prueba": "3. Sin desbordamiento horizontal a 375px",
+    "ok": true,
+    "detalle": "scrollWidth=375, clientWidth=375, fuera=[]"
+  },
+  {
+    "prueba": "3. Sin desbordamiento horizontal a 768px",
+    "ok": true,
+    "detalle": "scrollWidth=768, clientWidth=768, fuera=[]"
+  },
+  {
+    "prueba": "3. Sin desbordamiento horizontal a 1280px",
+    "ok": true,
+    "detalle": "scrollWidth=1280, clientWidth=1280, fuera=[]"
+  },
+  {
+    "prueba": "4a. Todos los controles alcanzables con Tab",
+    "ok": true,
+    "detalle": "35 paradas: A Saltar al contenido | A Wilson Molina, ir al inicio | A Sobre mí | A Habilidades | A Experiencia | A Proyectos | A Contacto | INPUT Acento azul | BUTTON theme-switch | A Ver proyectos | A Escribirme | A LinkedIn (se abre en una pes | INPUT project-search | BUTTON Todos | BUTTON Accesibilidad | BUTTON CSS | BUTTON Datos | BUTTON JavaScript | BUTTON Node.js | BUTTON PHP | BUTTON Power BI | BUTTON React | BUTTON SQL | BUTTON Tiempo real | BUTTON TypeScript | A Ver demo: OrdenaYa — pedidos para restaurantes (se abre en una pestaña nueva) | A Código: OrdenaYa — pedidos para restaurantes (se abre en una pestaña nueva) | A Ver demo: Sistema de gestión de citas (se abre en una pestaña nueva) | A Código: Sistema de gestión de citas (se abre en una pestaña nueva) | A Ver demo: Portafolio personal (se abre en una pestaña nueva) | A Código: Portafolio personal (se abre en una pestaña nueva) | A Correomolina9808@gmail.com | A LinkedIn (se abre en una pes | A GitHub (se abre en una pesta | A Portafolio (se abre en una p"
+  },
+  {
+    "prueba": "4b. Foco visible en todas las paradas",
+    "ok": true,
+    "detalle": "outline >= 2px en todas"
+  },
+  {
+    "prueba": "4c. Primer Tab = 'Saltar al contenido' y lleva a <main>",
+    "ok": true,
+    "detalle": "Saltar al contenido"
+  },
+  {
+    "prueba": "4d. Acento cambia con flechas del teclado",
+    "ok": true,
+    "detalle": "verde"
+  },
+  {
+    "prueba": "5a.1 Estado inicial: 6 proyectos",
+    "ok": true,
+    "detalle": "Mostrando 6 proyectos de 6"
+  },
+  {
+    "prueba": "5a.2 Etiqueta 'React' -> 3",
+    "ok": true,
+    "detalle": "Mostrando 3 proyectos de 6"
+  },
+  {
+    "prueba": "5a.3 Etiqueta + búsqueda 'pedidos' -> 1 (filtros combinados)",
+    "ok": true,
+    "detalle": "Mostrando 1 proyecto de 6"
+  },
+  {
+    "prueba": "5a.4 Búsqueda sin tildes/mayúsculas 'FACTURACION' -> 'facturación'",
+    "ok": true,
+    "detalle": "Mostrando 1 proyecto de 6"
+  },
+  {
+    "prueba": "5a.5 Sin resultados -> estado vacío visible",
+    "ok": true,
+    "detalle": "Mostrando 0 proyectos de 6"
+  },
+  {
+    "prueba": "5a.6 'Limpiar filtros' restaura 6 y devuelve el foco al buscador",
+    "ok": true,
+    "detalle": "Mostrando 6 proyectos de 6"
+  },
+  {
+    "prueba": "5a.10 Proyecto privado muestra nota en vez de enlaces rotos",
+    "ok": true,
+    "detalle": ""
+  },
+  {
+    "prueba": "5a.11 Enlaces externos con rel=noopener",
+    "ok": true,
+    "detalle": ""
+  },
+  {
+    "prueba": "5a.8 Atajo '/' enfoca el buscador",
+    "ok": true,
+    "detalle": ""
+  },
+  {
+    "prueba": "5a.9 meta theme-color sincronizado",
+    "ok": true,
+    "detalle": ""
+  },
+  {
+    "prueba": "5a.7 Región aria-live para anunciar resultados",
+    "ok": true,
+    "detalle": ""
+  },
+  {
+    "prueba": "5b. Acento violeta aplicado, guardado y persistente al recargar",
+    "ok": true,
+    "detalle": "#6d28d9"
+  },
+  {
+    "prueba": "6a. Primera visita con sistema light -> tema light",
+    "ok": true,
+    "detalle": ""
+  },
+  {
+    "prueba": "6b. Sin preferencia guardada, sigue el cambio del sistema en vivo",
+    "ok": true,
+    "detalle": ""
+  },
+  {
+    "prueba": "6c. Elección manual prevalece sobre el sistema",
+    "ok": true,
+    "detalle": ""
+  },
+  {
+    "prueba": "6d. prefers-reduced-motion: reduce -> sin animación de entrada ni transiciones",
+    "ok": true,
+    "detalle": {
+      "opacity": "1",
+      "transform": "none",
+      "transition": "1e-05s",
+      "scroll": "auto"
+    }
+  },
+  {
+    "prueba": "6e. reduce -> sin desplazamiento en hover",
+    "ok": true,
+    "detalle": "none"
+  },
+  {
+    "prueba": "6f. no-preference -> la animación sí existe",
+    "ok": true,
+    "detalle": "0.3s, 0.3s, 0.3s, 0.3s"
+  }
+]
